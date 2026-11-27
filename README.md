@@ -73,7 +73,7 @@ Add this to `claude_desktop_config.json` (Claude Desktop) or `.cursor/mcp.json` 
 | `jobstreet_scraper` | JobStreet Scraper (Malaysia, Singapore, PH, ID + JobsDB) | $0.001 / job | [Actor](https://apify.com/webdatatools/jobstreet-scraper) |
 | `infojobs_scraper` | InfoJobs Scraper (Spain Jobs, Salaries, Companies) | $0.001 / job | [Actor](https://apify.com/webdatatools/infojobs-scraper) |
 | `stepstone_scraper` | StepStone Scraper (Germany, Austria, Belgium Jobs) | $0.001 / job | [Actor](https://apify.com/webdatatools/stepstone-scraper) |
-| `naukri_jobs_scraper` | Naukri Jobs Scraper (Salary, Skills, Company Rating) | $0.0008 / job | [Actor](https://apify.com/webdatatools/naukri-jobs-scraper) |
+| `naukri_jobs_scraper` | Naukri Jobs Scraper (Salary, Skills, Company Rating) | $0.00036 / job | [Actor](https://apify.com/webdatatools/naukri-jobs-scraper) |
 | `zillow_scraper` | Zillow Scraper (Homes for Sale, Rent & Sold, Zestimates) | $0.00044 / home | [Actor](https://apify.com/webdatatools/zillow-scraper) |
 | `zillow_detail_scraper` | Zillow Home Details Scraper (Description, Photos, History) | $0.003 / home | [Actor](https://apify.com/webdatatools/zillow-detail-scraper) |
 | `redfin_scraper` | Redfin Scraper (Homes for Sale, Prices, Details) | $0.001 / home | [Actor](https://apify.com/webdatatools/redfin-scraper) |

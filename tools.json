@@ -2220,7 +2220,7 @@
     "name": "naukri_jobs_scraper",
     "actor": "webdatatools~naukri-jobs-scraper",
     "title": "Naukri Jobs Scraper (Salary, Skills, Company Rating)",
-    "description": "Scrape Naukri.com job listings by keyword and city or from any search URL: title, company, salary range, experience, skills, work mode, posting date and AmbitionBox company rating. Real browser, no login, pay per job. Billed to your own Apify account: ~$0.0008 per job (Apify free-plan price, lower on paid plans).",
+    "description": "Scrape Naukri.com job listings by keyword and city or from any search URL: title, company, salary range, experience, skills, work mode, posting date and AmbitionBox company rating. Real browser, no login, pay per job. Billed to your own Apify account: ~$0.00036 per job (Apify free-plan price, lower on paid plans).",
     "inputSchema": {
       "type": "object",
       "properties": {
@@ -2297,7 +2297,7 @@
       "startUrls"
     ],
     "urlSourceFields": [],
-    "price": "$0.0008 / job"
+    "price": "$0.00036 / job"
   },
   {
     "name": "zillow_scraper",
