@@ -1536,7 +1536,7 @@
     },
     {
       "name": "autoscout24_scraper",
-      "description": "AutoScout24 Scraper extracts car listings from any AutoScout24 country site: make, model, price, mileage, registration, fuel, power, seller and location, per 1,000 listings. Billed to your own Apify account: ~$0.001 per listing (Apify free-plan price, lower on paid plans).",
+      "description": "AutoScout24 Scraper extracts car listings from any AutoScout24 country site: make, model, price, mileage, registration, fuel, power, seller and location, per 1,000 listings. Billed to your own Apify account: ~$0.00042 per listing (Apify free-plan price, lower on paid plans).",
       "inputSchema": {
         "type": "object",
         "properties": {

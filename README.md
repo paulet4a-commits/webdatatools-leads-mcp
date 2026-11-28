@@ -65,7 +65,7 @@ Add this to `claude_desktop_config.json` (Claude Desktop) or `.cursor/mcp.json` 
 | `smartrecruiters_jobs_scraper` | SmartRecruiters Jobs Scraper | $0.001 / job | [Actor](https://apify.com/webdatatools/smartrecruiters-jobs-scraper) |
 | `seek_jobs_scraper` | Seek Jobs Scraper (Australia & New Zealand) | $0.001 / job | [Actor](https://apify.com/webdatatools/seek-jobs-scraper) |
 | `dice_jobs_scraper` | Dice Jobs Scraper | $0.001 / job | [Actor](https://apify.com/webdatatools/dice-jobs-scraper) |
-| `autoscout24_scraper` | AutoScout24 Scraper | $0.001 / listing | [Actor](https://apify.com/webdatatools/autoscout24-scraper) |
+| `autoscout24_scraper` | AutoScout24 Scraper | $0.00042 / listing | [Actor](https://apify.com/webdatatools/autoscout24-scraper) |
 | `rightmove_scraper` | Rightmove Scraper | $0.001 / property | [Actor](https://apify.com/webdatatools/rightmove-scraper) |
 | `wellfound_jobs_scraper` | Wellfound Jobs Scraper (AngelList Startup Jobs) | $0.00149 / job | [Actor](https://apify.com/webdatatools/wellfound-jobs-scraper) |
 | `yandex_maps_scraper` | Yandex Maps Scraper (Places, Ratings, Phones) | $0.00019 / place | [Actor](https://apify.com/webdatatools/yandex-maps-scraper) |
