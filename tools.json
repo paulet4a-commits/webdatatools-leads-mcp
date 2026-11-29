@@ -3,7 +3,7 @@
     "name": "career_site_jobs_api",
     "actor": "webdatatools~career-site-jobs-api",
     "title": "Career Site Jobs API (Greenhouse, Lever, Ashby, Workday +1)",
-    "description": "Career Site Jobs API finds which ATS a company uses (Greenhouse, Lever, Ashby, SmartRecruiters, Workday) from its domain or name and returns its open jobs in one unified format, $3 per 1,000 jobs. Billed to your own Apify account: ~$0.002 per job (Apify free-plan price, lower on paid plans).",
+    "description": "Career Site Jobs API finds which ATS a company uses (Greenhouse, Lever, Ashby, SmartRecruiters, Workday) from its domain or name and returns its open jobs in one unified format, $3 per 1,000 jobs. Billed to your own Apify account: ~$0.0013 per job (Apify free-plan price, lower on paid plans).",
     "inputSchema": {
       "type": "object",
       "properties": {
@@ -59,7 +59,7 @@
     },
     "arrayFields": [],
     "urlSourceFields": [],
-    "price": "$0.002 / job"
+    "price": "$0.0013 / job"
   },
   {
     "name": "workday_jobs_scraper",
@@ -108,7 +108,7 @@
     "name": "google_maps_scraper",
     "actor": "webdatatools~google-maps-scraper",
     "title": "Google Maps Scraper",
-    "description": "Google Maps Scraper extracts places from Google Maps search: name, category, address, phone, website, rating, review count, coordinates and today's hours, in any country, no browser, $2 per 1,000 places. Billed to your own Apify account: ~$0.00024 per place (Apify free-plan price, lower on paid plans).",
+    "description": "Google Maps Scraper extracts places from Google Maps search: name, category, address, phone, website, rating, review count, coordinates and today's hours, in any country, no browser, $2 per 1,000 places. Billed to your own Apify account: ~$0.000097 per place (Apify free-plan price, lower on paid plans).",
     "inputSchema": {
       "type": "object",
       "properties": {
@@ -174,7 +174,7 @@
     },
     "arrayFields": [],
     "urlSourceFields": [],
-    "price": "$0.00024 / place"
+    "price": "$0.000097 / place"
   },
   {
     "name": "2gis_places_scraper",
@@ -391,7 +391,7 @@
     "name": "company_360",
     "actor": "webdatatools~company-360",
     "title": "Company 360: full company profile from a domain",
-    "description": "Build company profiles from domains: contacts, tech stack, DNS/security, SEO, hiring and company facts. Only profiles meeting your section-completeness threshold enter results; rejected profiles remain available as diagnostics. Billed to your own Apify account: ~$0.05 per company (Apify free-plan price, lower on paid plans).",
+    "description": "Build company profiles from domains: contacts, tech stack, DNS/security, SEO, hiring and company facts. Only profiles meeting your section-completeness threshold enter results; rejected profiles remain available as diagnostics. Billed to your own Apify account: ~$0.02 per company (Apify free-plan price, lower on paid plans).",
     "inputSchema": {
       "type": "object",
       "properties": {
@@ -455,7 +455,7 @@
       "domains"
     ],
     "urlSourceFields": [],
-    "price": "$0.05 / company"
+    "price": "$0.02 / company"
   },
   {
     "name": "hiring_signals",
@@ -510,7 +510,7 @@
     "name": "yc_companies_scraper",
     "actor": "webdatatools~yc-companies-scraper",
     "title": "Y Combinator Companies & Founders Scraper",
-    "description": "Y Combinator company directory scraper — batch, industry, hiring status, one-liner, description and founder names/titles/LinkedIn/Twitter for every YC-funded startup, one row per company. Billed to your own Apify account: ~$0.002 per result (Apify free-plan price, lower on paid plans).",
+    "description": "Y Combinator company directory scraper — batch, industry, hiring status, one-liner, description and founder names/titles/LinkedIn/Twitter for every YC-funded startup, one row per company. Billed to your own Apify account: ~$0.00081 per result (Apify free-plan price, lower on paid plans).",
     "inputSchema": {
       "type": "object",
       "properties": {
@@ -589,13 +589,13 @@
       "statuses"
     ],
     "urlSourceFields": [],
-    "price": "$0.002 / result"
+    "price": "$0.00081 / result"
   },
   {
     "name": "wikidata_entity_enrichment",
     "actor": "webdatatools~wikidata-entity-enrichment",
     "title": "Wikidata Entity & Company Enrichment (facts, IDs, links)",
-    "description": "Resolve Wikidata QIDs, names and Wikipedia URLs into useful entity facts and links. Valid entities enter results; failed lookups stay in Diagnostics. Batch and Standby HTTP API, with result-budget checks and requested-language labels. Billed to your own Apify account: ~$0.001 per result (Apify free-plan price, lower on paid plans).",
+    "description": "Resolve Wikidata QIDs, names and Wikipedia URLs into useful entity facts and links. Valid entities enter results; failed lookups stay in Diagnostics. Batch and Standby HTTP API, with result-budget checks and requested-language labels. Billed to your own Apify account: ~$0.0004 per result (Apify free-plan price, lower on paid plans).",
     "inputSchema": {
       "type": "object",
       "properties": {
@@ -634,7 +634,7 @@
       "entities"
     ],
     "urlSourceFields": [],
-    "price": "$0.001 / result"
+    "price": "$0.0004 / result"
   },
   {
     "name": "email_validator",
@@ -673,7 +673,7 @@
     "name": "overpass_poi_extractor",
     "actor": "webdatatools~overpass-poi-extractor",
     "title": "OpenStreetMap POI Extractor (Overpass API: shops, amenities)",
-    "description": "OpenStreetMap POI Extractor returns shops, cafes, restaurants and any tagged place within a radius, a bounding box, or a named area — one row per point of interest, powered by the free Overpass API. Billed to your own Apify account: ~$0.0005 per place (Apify free-plan price, lower on paid plans).",
+    "description": "OpenStreetMap POI Extractor returns shops, cafes, restaurants and any tagged place within a radius, a bounding box, or a named area — one row per point of interest, powered by the free Overpass API. Billed to your own Apify account: ~$0.00035 per place (Apify free-plan price, lower on paid plans).",
     "inputSchema": {
       "type": "object",
       "properties": {
@@ -756,13 +756,13 @@
       "categories"
     ],
     "urlSourceFields": [],
-    "price": "$0.0005 / place"
+    "price": "$0.00035 / place"
   },
   {
     "name": "market_quotes",
     "actor": "webdatatools~market-quotes",
     "title": "Stock, Crypto & FX Quotes",
-    "description": "Live-delayed stock, ETF, index, cryptocurrency and foreign-exchange quotes in one call — price, change, day range, volume and optional history, from free public endpoints with no API key. Billed to your own Apify account: ~$0.001 per Quote (Apify free-plan price, lower on paid plans).",
+    "description": "Live-delayed stock, ETF, index, cryptocurrency and foreign-exchange quotes in one call — price, change, day range, volume and optional history, from free public endpoints with no API key. Billed to your own Apify account: ~$0.00044 per Quote (Apify free-plan price, lower on paid plans).",
     "inputSchema": {
       "type": "object",
       "properties": {
@@ -807,13 +807,13 @@
       "symbols"
     ],
     "urlSourceFields": [],
-    "price": "$0.001 / Quote"
+    "price": "$0.00044 / Quote"
   },
   {
     "name": "yahoo_finance_scraper",
     "actor": "webdatatools~yahoo-finance-scraper",
     "title": "Yahoo Finance Scraper (Quotes, Fundamentals, Financials, News)",
-    "description": "Scrape Yahoo Finance for any ticker: live-delayed price, market cap, P/E, EPS, dividends, sector, employees, analyst targets and ratings, plus optional income statements, balance sheet, cash flow, ownership, insider trades, news and price history. No API key. Billed to your own Apify account: ~$0.0015 per symbol (Apify free-plan price, lower on paid plans).",
+    "description": "Scrape Yahoo Finance for any ticker: live-delayed price, market cap, P/E, EPS, dividends, sector, employees, analyst targets and ratings, plus optional income statements, balance sheet, cash flow, ownership, insider trades, news and price history. No API key. Billed to your own Apify account: ~$0.0006 per symbol (Apify free-plan price, lower on paid plans).",
     "inputSchema": {
       "type": "object",
       "properties": {
@@ -867,13 +867,13 @@
       "symbols"
     ],
     "urlSourceFields": [],
-    "price": "$0.0015 / symbol"
+    "price": "$0.0006 / symbol"
   },
   {
     "name": "dexscreener_scraper",
     "actor": "webdatatools~dexscreener-scraper",
     "title": "DexScreener Scraper (DEX Pairs, Prices, Liquidity, Boosts)",
-    "description": "Get DEX pair data from DexScreener's official public API: price, 5m-24h price change, volume, buys/sells, liquidity, FDV, market cap and creation date for any token or pair on Solana, Ethereum, Base, BSC and 80+ chains — plus the latest token profiles and top boosted tokens. Billed to your own Apify account: ~$0.0005 per row (Apify free-plan price, lower on paid plans).",
+    "description": "Get DEX pair data from DexScreener's official public API: price, 5m-24h price change, volume, buys/sells, liquidity, FDV, market cap and creation date for any token or pair on Solana, Ethereum, Base, BSC and 80+ chains — plus the latest token profiles and top boosted tokens. Billed to your own Apify account: ~$0.00024 per row (Apify free-plan price, lower on paid plans).",
     "inputSchema": {
       "type": "object",
       "properties": {
@@ -957,13 +957,13 @@
       "pairAddresses"
     ],
     "urlSourceFields": [],
-    "price": "$0.0005 / row"
+    "price": "$0.00024 / row"
   },
   {
     "name": "polymarket_scraper",
     "actor": "webdatatools~polymarket-scraper",
     "title": "Polymarket Scraper (Prediction Markets, Odds, Volume)",
-    "description": "Scrape Polymarket prediction markets: question, outcomes with live prices (implied probabilities), 24h and total volume, liquidity, bid/ask, end date and event. Rank by volume or liquidity, filter by tag, or search by text. No API key. Billed to your own Apify account: ~$0.00075 per market (Apify free-plan price, lower on paid plans).",
+    "description": "Scrape Polymarket prediction markets: question, outcomes with live prices (implied probabilities), 24h and total volume, liquidity, bid/ask, end date and event. Rank by volume or liquidity, filter by tag, or search by text. No API key. Billed to your own Apify account: ~$0.00046 per market (Apify free-plan price, lower on paid plans).",
     "inputSchema": {
       "type": "object",
       "properties": {
@@ -1018,7 +1018,7 @@
     },
     "arrayFields": [],
     "urlSourceFields": [],
-    "price": "$0.00075 / market"
+    "price": "$0.00046 / market"
   },
   {
     "name": "stocktwits_scraper",
@@ -1122,7 +1122,7 @@
     "name": "crypto_fear_greed_index",
     "actor": "webdatatools~crypto-fear-greed-index",
     "title": "Crypto Fear & Greed Index (Daily History, Bitcoin Sentiment)",
-    "description": "Get the Crypto Fear & Greed Index — today's value and daily history back to 2018 — as clean rows: date, 0-100 value, sentiment (Extreme Fear to Extreme Greed) and day-over-day change. For trading bots, dashboards and backtests. No API key. Billed to your own Apify account: ~$0.0005 per day (Apify free-plan price, lower on paid plans).",
+    "description": "Get the Crypto Fear & Greed Index — today's value and daily history back to 2018 — as clean rows: date, 0-100 value, sentiment (Extreme Fear to Extreme Greed) and day-over-day change. For trading bots, dashboards and backtests. No API key. Billed to your own Apify account: ~$0.00035 per day (Apify free-plan price, lower on paid plans).",
     "inputSchema": {
       "type": "object",
       "properties": {
@@ -1143,7 +1143,7 @@
     },
     "arrayFields": [],
     "urlSourceFields": [],
-    "price": "$0.0005 / day"
+    "price": "$0.00035 / day"
   },
   {
     "name": "remote_jobs_aggregator",
@@ -2142,7 +2142,7 @@
     "name": "stepstone_scraper",
     "actor": "webdatatools~stepstone-scraper",
     "title": "StepStone Scraper (Germany, Austria, Belgium Jobs)",
-    "description": "Scrape StepStone job listings in Germany, Austria and Belgium by keyword, location and radius, or by search URL: job title, company, logo, location, date posted, labels, skills, description snippet, quick-apply and sponsored flags. Billed to your own Apify account: ~$0.001 per job (Apify free-plan price, lower on paid plans).",
+    "description": "Scrape StepStone job listings in Germany, Austria and Belgium by keyword, location and radius, or by search URL: job title, company, logo, location, date posted, labels, skills, description snippet, quick-apply and sponsored flags. Billed to your own Apify account: ~$0.0004 per job (Apify free-plan price, lower on paid plans).",
     "inputSchema": {
       "type": "object",
       "properties": {
@@ -2214,7 +2214,7 @@
       "searchUrls"
     ],
     "urlSourceFields": [],
-    "price": "$0.001 / job"
+    "price": "$0.0004 / job"
   },
   {
     "name": "naukri_jobs_scraper",
@@ -2405,7 +2405,7 @@
     "name": "redfin_scraper",
     "actor": "webdatatools~redfin-scraper",
     "title": "Redfin Scraper (Homes for Sale, Prices, Details)",
-    "description": "Scrape Redfin homes for sale from any search URL or ZIP code, filters included: price, beds, baths, sq ft, price per sq ft, lot, year built, HOA, days on market, address, coordinates, broker and remarks. Billed to your own Apify account: ~$0.001 per home (Apify free-plan price, lower on paid plans).",
+    "description": "Scrape Redfin homes for sale from any search URL or ZIP code, filters included: price, beds, baths, sq ft, price per sq ft, lot, year built, HOA, days on market, address, coordinates, broker and remarks. Billed to your own Apify account: ~$0.0004 per home (Apify free-plan price, lower on paid plans).",
     "inputSchema": {
       "type": "object",
       "properties": {
@@ -2434,7 +2434,7 @@
       "searchUrls"
     ],
     "urlSourceFields": [],
-    "price": "$0.001 / home"
+    "price": "$0.0004 / home"
   },
   {
     "name": "kleinanzeigen_scraper",
@@ -2489,7 +2489,7 @@
     "name": "google_maps_email_extractor",
     "actor": "webdatatools~google-maps-email-extractor",
     "title": "Google Maps Email Extractor: Only Places With E-mail",
-    "description": "Google Maps places with the e-mail, phone and socials from each business website. $0.002 per place, plus $0.003 only when an e-mail is found (free plan). \"Only places with an e-mail\" charges only places that have one. Category, review and rating filters; many locations; Maps links. Billed to your own Apify account: ~$0.002 per Place (Apify free-plan price, lower on paid plans).",
+    "description": "Google Maps places with the e-mail, phone and socials from each business website. $0.002 per place, plus $0.003 only when an e-mail is found (free plan). \"Only places with an e-mail\" charges only places that have one. Category, review and rating filters; many locations; Maps links. Billed to your own Apify account: ~$0.0008 per Place (Apify free-plan price, lower on paid plans).",
     "inputSchema": {
       "type": "object",
       "properties": {
@@ -2602,7 +2602,7 @@
     },
     "arrayFields": [],
     "urlSourceFields": [],
-    "price": "$0.002 / Place"
+    "price": "$0.0008 / Place"
   },
   {
     "name": "yellowpages_scraper",
@@ -2644,7 +2644,7 @@
     "name": "arbeitsagentur_jobs_scraper",
     "actor": "webdatatools~arbeitsagentur-jobs-scraper",
     "title": "Arbeitsagentur Jobs Scraper (Germany Job Listings)",
-    "description": "Scrape German job listings from the Bundesagentur fuer Arbeit Jobsuche by keyword, place, radius, working time and publication date: title, employer, location, publication and start dates, reference number and link. Billed to your own Apify account: ~$0.002 per job (Apify free-plan price, lower on paid plans).",
+    "description": "Scrape German job listings from the Bundesagentur fuer Arbeit Jobsuche by keyword, place, radius, working time and publication date: title, employer, location, publication and start dates, reference number and link. Billed to your own Apify account: ~$0.00081 per job (Apify free-plan price, lower on paid plans).",
     "inputSchema": {
       "type": "object",
       "properties": {
@@ -2703,7 +2703,7 @@
     },
     "arrayFields": [],
     "urlSourceFields": [],
-    "price": "$0.002 / job"
+    "price": "$0.00081 / job"
   },
   {
     "name": "himalayas_jobs_scraper",
@@ -2884,7 +2884,7 @@
     "name": "foundit_jobs_scraper",
     "actor": "webdatatools~foundit-jobs-scraper",
     "title": "Foundit Jobs Scraper (India Jobs, Salaries, Skills)",
-    "description": "Scrape Foundit (formerly Monster India) job listings by keyword and city: job title, company, location, experience range, salary text, employment type, skills, posting date and link. India only. Billed to your own Apify account: ~$0.0035 per job (Apify free-plan price, lower on paid plans).",
+    "description": "Scrape Foundit (formerly Monster India) job listings by keyword and city: job title, company, location, experience range, salary text, employment type, skills, posting date and link. India only. Billed to your own Apify account: ~$0.00141 per job (Apify free-plan price, lower on paid plans).",
     "inputSchema": {
       "type": "object",
       "properties": {
@@ -2922,7 +2922,7 @@
     },
     "arrayFields": [],
     "urlSourceFields": [],
-    "price": "$0.0035 / job"
+    "price": "$0.00141 / job"
   },
   {
     "name": "totaljobs_scraper",
@@ -2995,7 +2995,7 @@
     "name": "naukrigulf_jobs_scraper",
     "actor": "webdatatools~naukrigulf-jobs-scraper",
     "title": "NaukriGulf Jobs Scraper (Gulf Job Listings)",
-    "description": "Scrape NaukriGulf job listings for the Gulf region by keyword and location: title, company, location, experience range, posting date, summary, skills and apply link. Pay per job. Billed to your own Apify account: ~$0.001 per job (Apify free-plan price, lower on paid plans).",
+    "description": "Scrape NaukriGulf job listings for the Gulf region by keyword and location: title, company, location, experience range, posting date, summary, skills and apply link. Pay per job. Billed to your own Apify account: ~$0.00044 per job (Apify free-plan price, lower on paid plans).",
     "inputSchema": {
       "type": "object",
       "properties": {
@@ -3033,13 +3033,13 @@
     },
     "arrayFields": [],
     "urlSourceFields": [],
-    "price": "$0.001 / job"
+    "price": "$0.00044 / job"
   },
   {
     "name": "propertyfinder_scraper",
     "actor": "webdatatools~propertyfinder-scraper",
     "title": "Property Finder Scraper (UAE Rent & Sale Listings)",
-    "description": "Scrape Property Finder UAE listings for rent or sale by location and price: price, bedrooms, bathrooms, size, location, agent, broker, listing date, link and photo, one row per listing. Billed to your own Apify account: ~$0.002 per listing (Apify free-plan price, lower on paid plans).",
+    "description": "Scrape Property Finder UAE listings for rent or sale by location and price: price, bedrooms, bathrooms, size, location, agent, broker, listing date, link and photo, one row per listing. Billed to your own Apify account: ~$0.00081 per listing (Apify free-plan price, lower on paid plans).",
     "inputSchema": {
       "type": "object",
       "properties": {
@@ -3085,6 +3085,6 @@
     },
     "arrayFields": [],
     "urlSourceFields": [],
-    "price": "$0.002 / listing"
+    "price": "$0.00081 / listing"
   }
 ]
