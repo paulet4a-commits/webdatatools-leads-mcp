@@ -79,7 +79,7 @@ Add this to `claude_desktop_config.json` (Claude Desktop) or `.cursor/mcp.json` 
 | `redfin_scraper` | Redfin Scraper (Homes for Sale, Prices, Details) | $0.0004 / home | [Actor](https://apify.com/webdatatools/redfin-scraper) |
 | `kleinanzeigen_scraper` | Kleinanzeigen Scraper (Ads, Prices, Locations) | $0.001 / ad | [Actor](https://apify.com/webdatatools/kleinanzeigen-scraper) |
 | `google_maps_email_extractor` | Google Maps Email Extractor: Only Places With E-mail | $0.0008 / Place | [Actor](https://apify.com/webdatatools/google-maps-email-extractor) |
-| `yellowpages_scraper` | YellowPages Business Scraper (USA Listings) | $0.001 / business | [Actor](https://apify.com/webdatatools/yellowpages-scraper) |
+| `yellowpages_scraper` | YellowPages Business Scraper (USA Listings) | $0.0007 / business | [Actor](https://apify.com/webdatatools/yellowpages-scraper) |
 | `arbeitsagentur_jobs_scraper` | Arbeitsagentur Jobs Scraper (Germany Job Listings) | $0.00081 / job | [Actor](https://apify.com/webdatatools/arbeitsagentur-jobs-scraper) |
 | `himalayas_jobs_scraper` | Himalayas Jobs Scraper (Remote Jobs with Filters) | $0.0008 / job | [Actor](https://apify.com/webdatatools/himalayas-jobs-scraper) |
 | `reed_jobs_scraper` | Reed Jobs Scraper (UK Jobs, Salaries, Locations) | $0.0004 / job | [Actor](https://apify.com/webdatatools/reed-jobs-scraper) |

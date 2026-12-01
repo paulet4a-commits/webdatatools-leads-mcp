@@ -2608,7 +2608,7 @@
     "name": "yellowpages_scraper",
     "actor": "webdatatools~yellowpages-scraper",
     "title": "YellowPages Business Scraper (USA Listings)",
-    "description": "Scrape YellowPages.com business search results for any keyword and place: business name, categories, business phone, address, website, star rating, review count, years in business and profile link. Real Chromium, no login, pay per business. Billed to your own Apify account: ~$0.001 per business (Apify free-plan price, lower on paid plans).",
+    "description": "Scrape YellowPages.com business search results for any keyword and place: business name, categories, business phone, address, website, star rating, review count, years in business and profile link. Real Chromium, no login, pay per business. Billed to your own Apify account: ~$0.0007 per business (Apify free-plan price, lower on paid plans).",
     "inputSchema": {
       "type": "object",
       "properties": {
@@ -2638,7 +2638,7 @@
     },
     "arrayFields": [],
     "urlSourceFields": [],
-    "price": "$0.001 / business"
+    "price": "$0.0007 / business"
   },
   {
     "name": "arbeitsagentur_jobs_scraper",
